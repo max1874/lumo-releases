@@ -12,6 +12,15 @@
 		<language>zh</language>
 		<!-- items -->
 		<item>
+			<title>1.0.27</title>
+			<pubDate>Tue, 22 Dec 2026 15:37:19 +0000</pubDate>
+			<sparkle:version>27</sparkle:version>
+			<sparkle:shortVersionString>1.0.27</sparkle:shortVersionString>
+			<sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+			<description><![CDATA[A new app icon, with a dark version.]]></description>
+			<enclosure url="https://github.com/max1874/lumo-releases/releases/download/v1.0.27/Lumo-1.0.27.zip" length="3331038" type="application/octet-stream" sparkle:edSignature="lwwBoZY44AHkO7tilqPIoIofh5/qOlF7TZ0MrVZ8tiMuyl1YgR6wD0jhCRY5N4ZcNBZ/7oGxrOQWNle+LMd4AQ=="/>
+		</item>
+		<item>
 			<title>1.0.26</title>
 			<pubDate>Mon, 07 Dec 2026 11:51:00 +0000</pubDate>
 			<sparkle:version>26</sparkle:version>
